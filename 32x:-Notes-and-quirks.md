@@ -44,6 +44,6 @@ Uses SCI, Sh2 TRAPA
 Uses EEPROM
 
 ### Sopwith32x 
-Homebrew, see https://github.com/cherishprojects/sopwith32x
-Requires the FRT for timing, set the following property:
-``helios.32x.sh2.frt=true``
+Homebrew, see https://github.com/cherishprojects/sopwith32x  
+Requires the FRT for timing, set the following property:   
+``helios.32x.sh2.frt=true`` 
