@@ -61,8 +61,20 @@ long enough for Master to reach (c) -> SLAVE is stuck
 
 **fix**: loop 0xA times instead of 0xD  
 
+//emu fix  
+
     if(currentPC == 0x00880a24){
                 if(m68k.getDataRegisterLong(0) == 0xd){
                    m68k.setDataRegisterLong(0,0xa);
                 }
      }
+
+//rom fix   
+
+The following patch fixes the issue, apply to the 1994-12-07 rom with sha1 hash:
+
+    150dace1482ebf38a0f6242be6d8b7ea19f8a737
+
+ips contents:
+
+    50 41 54 43 48 00 07 CE 00 02 4E 71 00 0A 23 00 01 0A 45 4F 46
